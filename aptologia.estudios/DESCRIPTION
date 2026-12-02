@@ -1,0 +1,11 @@
+Package: aptologia.estudios
+Title: Aptología open studies on Colombian rental listings
+Version: 2026.11.1
+Authors@R: c(person(given="Aptologia", email="mauro@aptologia.com", role=c("aut","cre")))
+Description: Open studies from Aptología on listing patterns in Colombian rental housing (duplicates, asking-price rounding, weekly turnover and more), November 2026. Each catalog row links to its canonical page on aptologia.com. License CC BY 4.0.
+License: CC BY 4.0 + file LICENSE
+URL: https://www.aptologia.com/datos, https://elbroker.r-universe.dev/aptologia.estudios
+BugReports: https://github.com/elbroker/aptologia-r-packages/issues
+Depends: R (>= 4.1)
+Encoding: UTF-8
+RoxygenNote: 7.3.2

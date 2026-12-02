@@ -1,0 +1,11 @@
+Package: aptologia.mercado
+Title: Aptología open housing-market data for Colombia (rent index, prices, rankings)
+Version: 2026.11.1
+Authors@R: c(person(given="Aptologia", email="mauro@aptologia.com", role=c("aut","cre")))
+Description: Open datasets from Aptología on asking rents, fair prices and neighborhood rankings in Colombia, November 2026. Each catalog row links to its canonical page on aptologia.com. License CC BY 4.0.
+License: CC BY 4.0 + file LICENSE
+URL: https://www.aptologia.com/datos, https://elbroker.r-universe.dev/aptologia.mercado
+BugReports: https://github.com/elbroker/aptologia-r-packages/issues
+Depends: R (>= 4.1)
+Encoding: UTF-8
+RoxygenNote: 7.3.2

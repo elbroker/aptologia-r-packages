@@ -1,0 +1,11 @@
+Package: aptologia.temas
+Title: Aptología thematic open datasets on Colombian rental housing
+Version: 2026.11.1
+Authors@R: c(person(given="Aptologia", email="mauro@aptologia.com", role=c("aut","cre")))
+Description: Thematic open datasets from Aptología (pets, furnished units, parking, HOA fees, affordability and more) for Colombian rental housing, November 2026. Each catalog row links to its canonical page on aptologia.com. License CC BY 4.0.
+License: CC BY 4.0 + file LICENSE
+URL: https://www.aptologia.com/datos, https://elbroker.r-universe.dev/aptologia.temas
+BugReports: https://github.com/elbroker/aptologia-r-packages/issues
+Depends: R (>= 4.1)
+Encoding: UTF-8
+RoxygenNote: 7.3.2
